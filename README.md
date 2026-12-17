@@ -12,4 +12,4 @@ When I'm not writing software, I'm usually taking photographs, playing guitar or
 
 ### elsewhere
 
-[website & photography](https://tomasvsantos.pt) · [twitter](https://twitter.com/TomasVSantos) · [instagram](https://instagram.com/TomasVSantos)
+[website & photography](https://tomasvsantos.pt) · [twitter](https://twitter.com/TomasVSantos) · [instagram](https://instagram.com/Tomas.VSantos)
