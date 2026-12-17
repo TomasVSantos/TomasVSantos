@@ -1,51 +1,15 @@
-# hey, i'm tomás 👋
+# hey, i'm tomás.
 
-software engineer from portugal 🇵🇹
+Software engineer from Torres Vedras, Portugal.
 
-i like building things, shipping them, then staring at the code three months later wondering who approved this architecture.
+I work on reporting infrastructure at N-able. Outside of work, I tend to build software for whatever niche I've become unnecessarily invested in that month.
 
-currently writing a suspicious amount of **TypeScript**, **Go**, and increasingly **Rust**.
+Music charts, photography tools, small utilities and a growing collection of repos that started with "surely this already exists".
 
-```ts
-const me = {
-  work: ["frontend", "backend", "developer experience"],
-  languages: ["TypeScript", "Go", "Rust", "Swift"],
-  tools: ["React", "Angular", "GraphQL", "Docker"],
-  interests: [
-    "making software less annoying",
-    "open source",
-    "photography",
-    "music",
-    "side projects that seemed easier at 2am",
-  ],
-};
-```
+Most of my professional work revolves around TypeScript, Go and GraphQL. My personal projects tend to take me somewhere completely different.
 
-## what i'm up to
+When I'm not writing software, I'm usually taking photographs, playing guitar or following Torreense to some questionable European destination.
 
-- 🦀 falling down the Rust rabbit hole
-- 🛠️ contributing to open source
-- 🍎 occasionally pretending I know Swift
-- ⚙️ learning more about distributed systems and backend architecture
-- 📸 taking photos when I'm not staring at a text editor
-- 🚢 strongly in favor of actually shipping the thing
+### elsewhere
 
-## things i believe in
-
-**boring code > clever code**
-
-**tests are cheaper than incidents**
-
-**the best architecture diagram is the one that still makes sense six months later**
-
-**`git push` is a feature**
-
-## find me elsewhere
-
-[website / photography](https://tomasvsantos.pt) ·
-[instagram](https://instagram.com/TomasVSantos) ·
-[x / twitter](https://twitter.com/TomasVSantos)
-
----
-
-<sub>probably fixing something that “should be a quick change”</sub>
+[website & photography](https://tomasvsantos.pt) · [twitter](https://twitter.com/TomasVSantos) · [instagram](https://instagram.com/TomasVSantos)
